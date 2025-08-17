@@ -1,0 +1,4 @@
+public class HelloWorld:
+This line declares a public class named HelloWorld. In Java, all code resides within classes. The filename of your Java source code must match the public class name (e.g., HelloWorld.java).
+public static void main(String[] args):
+This is the main method, which serves as the entry point for any standalone Java application. 
